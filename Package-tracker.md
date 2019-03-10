@@ -9,7 +9,7 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 
 | Go package name | Debian package name[1] | Assignee | (wnpp\|tracker\|packages)[2] | ITP[3] | Done Packaging | RFS | Salsa Repository | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| github.com/spkg/bom                   |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/spkg/bom                   |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | github.com/badgerodon/collections     |   | @ | [ ] | # | [ ] | [ ] |   | lazygit fix is needed (replace github.com/golang-collections/collections to github.com/badgerodon/collections) |
 | github.com/jesseduffield/gocui        |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jesseduffield/go-getter    |   | @jmkim | [ ] | # | [ ] | [ ] |   | includes executable |
