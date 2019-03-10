@@ -1,3 +1,5 @@
+What to do if upstream does not provide any releases/tags and uscan is powerless?
+
 Replace `debian/watch` content with this:
 
 ```
