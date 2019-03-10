@@ -39,9 +39,9 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 | gopkg.in/src-d/go-git.v4              |   | @ | [ ] | # | [ ] | [ ] |   | includes executable / circular dependencies |
 | github.com/gokyle/fswatch             |   | @ | [ ] | # | [ ] | [ ] |   | includes executable |
 | github.com/MichaelTJones/walk         |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
-| github.com/nozzle/throttler           |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/mgutz/to                   |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/mgutz/minimist             |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/nozzle/throttler           |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
+| github.com/mgutz/to                   |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
+| github.com/mgutz/minimist             |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | gopkg.in/godo.v2                      |   | @ | [ ] | # | [ ] | [ ] |   | includes executable |
 | gopkg.in/godo.v1                      |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
 | github.com/mgutz/goa                  |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
