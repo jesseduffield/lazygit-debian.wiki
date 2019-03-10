@@ -37,7 +37,7 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 | github.com/alcortesm/tgz              |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | gopkg.in/src-d/go-git-fixtures.v3     |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
 | gopkg.in/src-d/go-git.v4              |   | @ | [ ] | # | [ ] | [ ] |   | includes executable / circular dependencies |
-| github.com/gokyle/fswatch             |   | @ | [ ] | # | [ ] | [ ] |   | includes executable |
+| github.com/gokyle/fswatch             | golang-github-gokyle-fswatch-dev | @jmkim | [x] | [#924274](https://bugs.debian.org/924274) | [x] | [x] | https://salsa.debian.org/go-team/packages/golang-github-gokyle-fswatch | includes executable |
 | github.com/MichaelTJones/walk         |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | github.com/nozzle/throttler           |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | github.com/mgutz/to                   |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
