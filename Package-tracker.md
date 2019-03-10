@@ -1,0 +1,48 @@
+# Package tracker
+
+
+## Dependency graph
+![lazygit-dependencies](https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/20190311.png)
+https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/20190311.png
+
+## Packaging status
+
+| Go package name | Debian package name[1] | Assignee | (wnpp\|tracker\|packages)[2] | ITP[3] | Done Packaging | RFS | Salsa Repository | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| github.com/spkg/bom                   |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/badgerodon/collections     |   | @ | [ ] | # | [ ] | [ ] |   | lazygit fix is needed (replace github.com/golang-collections/collections to github.com/badgerodon/collections) |
+| github.com/jesseduffield/gocui        |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jesseduffield/go-getter    |   | @jmkim | [ ] | # | [ ] | [ ] |   | includes executable |
+| github.com/cloudfoundry/jibber_jabber |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jesseduffield/pty          |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jesseduffield/termbox-go   |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/stvp/roll                  |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/heroku/rollrus             |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/hashicorp/go-safetemp      |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/src-d/gcfg                 |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jbenet/go-context          |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/emirpasic/gods             |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/kevinburke/ssh_config      |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/anmitsu/go-shlex           |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/gliderlabs/ssh             |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| gopkg.in/src-d/go-billy.v4            |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/alcortesm/tgz              |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| gopkg.in/src-d/go-git-fixtures.v3     |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
+| gopkg.in/src-d/go-git.v4              |   | @ | [ ] | # | [ ] | [ ] |   | includes executable / circular dependencies |
+| github.com/gokyle/fswatch             |   | @ | [ ] | # | [ ] | [ ] |   | includes executable |
+| github.com/MichaelTJones/walk         |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/nozzle/throttler           |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/mgutz/to                   |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/mgutz/minimist             |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| gopkg.in/godo.v2                      |   | @ | [ ] | # | [ ] | [ ] |   | includes executable |
+| gopkg.in/godo.v1                      |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
+| github.com/mgutz/goa                  |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
+| github.com/mgutz/str                  |   | @ | [ ] | # | [ ] | [ ] |   | includes executable / circular dependencies |
+| github.com/jesseduffield/lazygit      | lazygit | @jmkim | [x] | [#908894](https://bugs.debian.org/908894) | [x] | [ ] | https://salsa.debian.org/go-team/packages/lazygit | includes executable |
+
+
+[1] Package name for library is like `golang-github-jesseduffield-gocui-dev` and Salsa repo name is like `golang-github-jesseduffield-gocui`. Both package name and Salsa repo name for executable is like `lazygit`. https://go-team.pages.debian.net/packaging.html#_naming_conventions_2
+
+[2] (wnpp|tracker|packages) : Should be nowhere either https://(wnpp|tracker|packages).debian.org
+
+[3] Submit ITP mail to BTS.
