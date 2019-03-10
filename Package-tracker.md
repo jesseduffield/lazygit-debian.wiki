@@ -9,7 +9,7 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 
 | Go package name | Debian package name[1] | Assignee | (wnpp\|tracker\|packages)[2] | ITP[3] | Done Packaging | RFS | Salsa Repository | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| github.com/spkg/bom                   | golang-github-spkg-bom-dev | @dawidd6 | [ ] | [#924259](https://bugs.debian.org/924259) | [x] | [ ] | https://salsa.debian.org/go-team/packages/golang-github-spkg-bom/ |   |
+| github.com/spkg/bom                   | golang-github-spkg-bom-dev | @dawidd6 | [ ] | [#924259](https://bugs.debian.org/924259) | [x] | [x] | https://salsa.debian.org/go-team/packages/golang-github-spkg-bom/ |   |
 | github.com/badgerodon/collections     |   | @ | [ ] | # | [ ] | [ ] |   | Set two `Package` in d/control: `golang-github-golang-collections-collections-dev` and `golang-githb-badgerodon-collections-dev`. (lazygit uses the former) |
 | github.com/jesseduffield/gocui        |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jesseduffield/go-getter    |   | @jmkim | [ ] | # | [ ] | [ ] |   | includes executable |
