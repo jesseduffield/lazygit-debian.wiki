@@ -13,9 +13,9 @@ Here is some RFS checklists from [Ruby team](https://wiki.debian.org/Teams/Ruby/
 
 ## Template
 
-There is no common RFS template used by Go Packaging Team, here are some examples from [Ruby team](https://wiki.debian.org/Teams/Ruby/Packaging#Requesting_Sponsorship) and [mentors.debian.net](https://mentors.debian.net/sponsor/rfs-howto).
+There is no common RFS template used by Go Packaging Team, here are some examples: [used by Ruby team](https://wiki.debian.org/Teams/Ruby/Packaging#Requesting_Sponsorship) and [used by mentors.debian.net](https://mentors.debian.net/sponsor/rfs-howto).
 
-Another example:
+Other examples:
 ```
 Dear Go team,
 
