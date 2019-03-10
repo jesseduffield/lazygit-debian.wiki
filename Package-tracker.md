@@ -19,14 +19,14 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | github.com/spkg/bom                   | golang-github-spkg-bom-dev | @dawidd6 | [ ] | [#924259](https://bugs.debian.org/924259) | [x] | [x] | https://salsa.debian.org/go-team/packages/golang-github-spkg-bom/ |   |
 | github.com/badgerodon/collections     |   | @ | [ ] | # | [ ] | [ ] |   | Set two `Package` in d/control: `golang-github-golang-collections-collections-dev` and `golang-githb-badgerodon-collections-dev`. (lazygit uses the former) |
-| github.com/jesseduffield/gocui        |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jesseduffield/gocui        |   | @jmkim | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jesseduffield/go-getter    |   | @jmkim | [ ] | # | [ ] | [ ] |   | includes executable |
 | github.com/cloudfoundry/jibber_jabber |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/jesseduffield/pty          |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/jesseduffield/termbox-go   |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jesseduffield/pty          |   | @jmkim | [ ] | # | [ ] | [ ] |   |   |
+| github.com/jesseduffield/termbox-go   |   | @jmkim | [ ] | # | [ ] | [ ] |   |   |
 | github.com/stvp/roll                  |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/heroku/rollrus             |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/hashicorp/go-safetemp      |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/hashicorp/go-safetemp      |   | @jmkim | [ ] | # | [ ] | [ ] |   |   |
 | github.com/src-d/gcfg                 |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jbenet/go-context          |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/emirpasic/gods             |   | @ | [ ] | # | [ ] | [ ] |   |   |
