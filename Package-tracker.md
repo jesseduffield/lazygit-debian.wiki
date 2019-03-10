@@ -30,15 +30,15 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 | github.com/src-d/gcfg                 |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jbenet/go-context          |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/emirpasic/gods             |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/kevinburke/ssh_config      |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/anmitsu/go-shlex           |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/kevinburke/ssh_config      |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
+| github.com/anmitsu/go-shlex           |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | github.com/gliderlabs/ssh             |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | gopkg.in/src-d/go-billy.v4            |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/alcortesm/tgz              |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/alcortesm/tgz              |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | gopkg.in/src-d/go-git-fixtures.v3     |   | @ | [ ] | # | [ ] | [ ] |   | circular dependencies |
 | gopkg.in/src-d/go-git.v4              |   | @ | [ ] | # | [ ] | [ ] |   | includes executable / circular dependencies |
 | github.com/gokyle/fswatch             |   | @ | [ ] | # | [ ] | [ ] |   | includes executable |
-| github.com/MichaelTJones/walk         |   | @ | [ ] | # | [ ] | [ ] |   |   |
+| github.com/MichaelTJones/walk         |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | github.com/nozzle/throttler           |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/mgutz/to                   |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/mgutz/minimist             |   | @ | [ ] | # | [ ] | [ ] |   |   |
