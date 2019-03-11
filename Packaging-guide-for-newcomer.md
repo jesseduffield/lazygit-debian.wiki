@@ -66,7 +66,7 @@ Let's say we're packaging `github.com/flynn/json5`. This package is a library.
     git checkout -b debian/sid
     tar xvf ../debian.tar.gz
     git add debian
-    git commit
+    git commit      # Initial commit for Debian release
     ```
 
 5. Do the packaging
@@ -79,7 +79,20 @@ Let's say we're packaging `github.com/flynn/json5`. This package is a library.
 6. Push to team repo
     - **In Go team repo, we cannot do `force-push` or remove branches/tags. Be careful before upload to team repo.**
     ```bash
+    # Create Salsa repository
     dh-make-golang create-salsa-project golang-github-flynn-json5
     git remote add salsa-go-team git@salsa.debian.org:go-team/packages/golang-github-flynn-json5.git
+
+    # Push branch 'debian/sid' to Salsa
+    git checkout debian/sid
     git push salsa-go-team debian/sid
+    git push salsa-go-team debian/sid --tags
+
+    # Push branch 'upstream' to Salsa
+    git checkout upstream
+    git push salsa-go-team upstream
+    git push salsa-go-team upstream --tags
+
+    # Get back to workspace
+    git checkout debian/sid
     ```
