@@ -71,7 +71,7 @@ Let's say we're packaging `github.com/flynn/json5`. This package is a library.
 
 5. Do the packaging
     1. Edit the files in `debian/` directory.
-    2. Tag the HEAD of branch `upstream`. (Read the Tagging above)
+    2. Tag the HEAD of branch `upstream`. (Read the [Tagging](#Tagging) above)
     3. Check with `lintian` and make the package lintian-clean.
     4. `dch -r` to mark `d/changelog` for release.
 
