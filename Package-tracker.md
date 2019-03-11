@@ -26,7 +26,7 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 | github.com/jesseduffield/termbox-go   |   | @jmkim | [ ] | # | [ ] | [ ] |   |   |
 | github.com/stvp/roll                  |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/heroku/rollrus             |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/hashicorp/go-safetemp      |   | @jmkim | [ ] | # | [ ] | [ ] |   |   |
+| github.com/hashicorp/go-safetemp      |   | @nightwarrior-xxx | [ ] | # | [ ] | [ ] |   |   |
 | github.com/src-d/gcfg                 |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jbenet/go-context          |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/emirpasic/gods             |   | @ | [ ] | # | [ ] | [ ] |   |   |
