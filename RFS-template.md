@@ -1,3 +1,5 @@
+Replace every `<*>` with appropriate informations.
+
 ```
 From: "<FULL_NAME>" <<EMAIL>>
 To: debian-go@lists.debian.org
