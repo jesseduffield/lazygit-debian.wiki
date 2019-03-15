@@ -30,7 +30,7 @@ https://github.com/jesseduffield/lazygit-debian/raw/master/deps-graph/exported/2
 | github.com/src-d/gcfg                 |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/jbenet/go-context          |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | github.com/emirpasic/gods             |   | @ | [ ] | # | [ ] | [ ] |   |   |
-| github.com/kevinburke/ssh_config      |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
+| github.com/kevinburke/ssh_config      |   | @dawidd6 | [ ] | #924618 | [x] | [x] | https://salsa.debian.org/go-team/packages/golang-github-kevinburke-ssh-config |   |
 | github.com/anmitsu/go-shlex           |   | @dawidd6 | [ ] | # | [ ] | [ ] |   |   |
 | github.com/gliderlabs/ssh             |   | @ | [ ] | # | [ ] | [ ] |   |   |
 | gopkg.in/src-d/go-billy.v4            |   | @ | [ ] | # | [ ] | [ ] |   |   |
