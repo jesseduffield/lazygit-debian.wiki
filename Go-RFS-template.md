@@ -26,6 +26,12 @@ And here is a nice script to generate RFS email easily:
 ```bash
 #!/bin/bash
 
+# requirements for this script to work properly:
+# - be in directory with debianized source
+# - it must be the first release of package
+# - it must close an ITP bug
+# - DEBFULLNAME and DEBEMAIL must be exported
+
 package="$(dpkg-parsechangelog -S Source)"
 version="$(dpkg-parsechangelog -S Version)"
 itp="$(dpkg-parsechangelog -S Closes)"
