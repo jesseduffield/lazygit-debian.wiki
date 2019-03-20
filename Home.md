@@ -1,6 +1,7 @@
 # lazygit-debian
 
-- [Package Tracker](Package-tracker) - See the status of packaging work for lazygit and its dependencies.
+- [Package tracker](https://github.com/jesseduffield/lazygit-debian/projects/1) - See the status of packaging work for lazygit and its dependencies.
+- [Dependency graph](Dependency-graph) - See the dependencies of `lazygit`
 - [Packaging guide for newcomer](Packaging-guide-for-newcomer) - Hello, newcomers!
 - [Request for Sponsorship](Request-for-Sponsorship) - RFS checklists and templates.
 - [Repo without tags and uscan](Repo-without-tags-and-uscan) - What to do in this situation?
