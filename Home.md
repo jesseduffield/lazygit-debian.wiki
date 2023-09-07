@@ -1,7 +1,7 @@
 # lazygit-debian
 
 ## Packaging status
-- [Package tracker](https://github.com/jesseduffield/lazygit-debian/projects/1) - See the status for packaging work for lazygit and its dependencies.
+- [Package tracker (ongoing, 2023~, for lazygit 0.40.2)](https://github.com/jesseduffield/lazygit-debian/projects/2) - See the status for packaging work for lazygit and its dependencies.
 - [Dependency graph](Dependency-graph) - See the dependencies of lazygit.
 
 ## Guides
